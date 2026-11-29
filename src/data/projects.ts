@@ -221,7 +221,7 @@ export const projects: Project[] = [
     id: "zand-zon",
     name: "Zand & Zon Marketplace Demo",
     description:
-      "Clickable 25-screen demo of a Dutch multi-brand natural-fibre clothing marketplace, built for a client proposal: storefront (catalogue, product, brand pages, basket, one checkout across brands, returns, transactional e-mails), brand dashboard (orders, payouts, products) and admin (fibre policy, product review, brands, content). Single-file HTML on GitHub Pages with a built-in self-test, neuromorphic design tokens and official payment logos; demo data only, not a production build.",
+      "Clickable 27-screen demo of a Dutch multi-brand natural-fibre clothing marketplace, built for a client proposal: storefront (catalogue, product, brand pages, basket, one checkout across brands, returns, transactional e-mails), brand dashboard (orders, payouts, products) and admin (fibre policy, product review, brands, content). Single-file HTML on GitHub Pages with a built-in self-test, neuromorphic design tokens and official payment logos; demo data only, not a production build.",
     tech: ["HTML", "CSS", "Vanilla JS", "GitHub Pages"],
     url: "https://cryptorichyrich.github.io/zand-zon-storefront-demo/",
     featured: false,
