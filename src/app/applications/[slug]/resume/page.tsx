@@ -20,6 +20,8 @@ function getApp(slug: string) {
       customTitle: row.tailoring_custom_title || "",
       customSummary: row.tailoring_custom_summary || "",
       keyAchievements: parseArr(row.tailoring_key_achievements),
+      emphasizeSkills: parseArr(row.tailoring_emphasize_skills),
+      emphasizeLabel: row.tailoring_emphasize_label || "Role-Specific Skills",
     },
   };
 }
@@ -109,7 +111,7 @@ export default async function TailoredResumePage({ params }: { params: Promise<{
         {profile.certifications.length > 0 && <section className="mb-6"><h2 className="text-base font-bold text-slate-900 uppercase tracking-wider border-b border-slate-200 pb-1 mb-3">Certifications</h2><ul className="space-y-1">{profile.certifications.map((cert,i) => <li key={i} className="text-sm text-slate-700">{cert.title} – {cert.institution} ({cert.date})</li>)}</ul></section>}
 
         <section><h2 className="text-base font-bold text-slate-900 uppercase tracking-wider border-b border-slate-200 pb-1 mb-3">Technical Skills</h2>
-          <div className="space-y-2">{skillGroups.map(g => <div key={g.category} className="text-sm"><span className="font-semibold text-slate-900">{g.category}: </span><span className="text-slate-700">{g.skills.map(s => s.name).join(", ")}</span></div>)}</div>
+          <div className="space-y-2">{app && app.tailoring.emphasizeSkills.length > 0 && <div className="text-sm"><span className="font-semibold text-slate-900">{app.tailoring.emphasizeLabel}: </span><span className="text-slate-700">{app.tailoring.emphasizeSkills.join(", ")}</span></div>}{skillGroups.map(g => <div key={g.category} className="text-sm"><span className="font-semibold text-slate-900">{g.category}: </span><span className="text-slate-700">{g.skills.map(s => s.name).join(", ")}</span></div>)}</div>
         </section>
       </div>
     </>
